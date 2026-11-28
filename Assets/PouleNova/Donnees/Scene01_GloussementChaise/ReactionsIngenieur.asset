@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7e51468f7182b355253276ecc7af2c5, type: 3}
+  m_Name: ReactionsIngenieur
+  m_EditorClassIdentifier: 
+  delaiEntreReactions: 4.0
+  parEtape:
+  - etape: 0
+    repliques:
+    - locuteur: "L'ing\u00E9nieur"
+      texte: "\u00C9videmment. Toi, tu es contente de me voir tant que j'ai \u00E7a."
+      reactionNova: 0
+      pointDeReprise: 0
+      pauseApres: 0.0
+  - etape: 1
+    repliques:
+    - locuteur: "L'ing\u00E9nieur"
+      texte: "Oui, oui. Elles sont devant toi, tes graines."
+      reactionNova: 0
+      pointDeReprise: 0
+      pauseApres: 0.0
+    - locuteur: "L'ing\u00E9nieur"
+      texte: "Picore. Je ne vais pas me sauver."
+      reactionNova: 0
+      pointDeReprise: 0
+      pauseApres: 0.0
+  - etape: 2
+    repliques:
+    - locuteur: "L'ing\u00E9nieur"
+      texte: "Viens l\u00E0. Tu veux rester un peu ?"
+      reactionNova: 0
+      pointDeReprise: 0
+      pauseApres: 0.0
+    - locuteur: "L'ing\u00E9nieur"
+      texte: "Moi non plus, je n'ai pas envie de rejoindre les autres tout de suite."
+      reactionNova: 0
+      pointDeReprise: 0
+      pauseApres: 0.0
+  - etape: 3
+    repliques:
+    - locuteur: "L'ing\u00E9nieur"
+      texte: "Par ici, Nova."
+      reactionNova: 0
+      pointDeReprise: 0
+      pauseApres: 0.0
+    - locuteur: "L'ing\u00E9nieur"
+      texte: "Oui, oui, c'est bien par l\u00E0."
+      reactionNova: 0
+      pointDeReprise: 0
+      pauseApres: 0.0
+  - etape: 4
+    repliques:
+    - locuteur: "L'ing\u00E9nieur"
+      texte: "Allez, hop. Elle est \u00E0 ta taille."
+      reactionNova: 0
+      pointDeReprise: 0
+      pauseApres: 0.0
+    - locuteur: "L'ing\u00E9nieur"
+      texte: "Je l'ai mesur\u00E9e deux fois. Elle tiendra."
+      reactionNova: 0
+      pointDeReprise: 0
+      pauseApres: 0.0
+  - etape: 5
+    repliques:
+    - locuteur: "L'ing\u00E9nieur"
+      texte: "Oui, je sais. Tu as gagn\u00E9 ta place \u00E0 table."
+      reactionNova: 0
+      pointDeReprise: 0
+      pauseApres: 0.0
+    - locuteur: "L'ing\u00E9nieur"
+      texte: "Chut. Le commandant va croire que c'est moi qui t'ai appris \u00E0 faire du bruit."
+      reactionNova: 0
+      pointDeReprise: 0
+      pauseApres: 0.0
+  repliquesAttente:
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Tu viens ?"
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Nova ? C'est par ici."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0

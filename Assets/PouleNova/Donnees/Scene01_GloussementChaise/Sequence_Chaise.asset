@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f411b2b17bbf3b4496865566a748efb9, type: 3}
+  m_Name: Sequence_Chaise
+  m_EditorClassIdentifier: 
+  identifiant: sequence_chaise
+  noteAuteur: "Chapitre II-Bis, p. 9 (\u00AB L'Adaptation ergonomique \u00BB). Dans le r\u00E9cit, la r\u00E9plique s'adresse au commandant ; le prototype n'a pas de commandant, l'ing\u00E9nieur la dit \u00E0 Nova."
+  lignes:
+  - locuteur: ""
+    texte: "\u00C0 c\u00F4t\u00E9 de sa place, une minuscule chaise est boulonn\u00E9e au support de la table."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "C'est une adaptation ergonomique pour membre d'\u00E9quipage de petite taille."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Avec une gamelle fix\u00E9e dessous, pour que rien ne s'envole au premier battement d'ailes."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Vas-y. Elle est \u00E0 toi."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  lignesReprise: []
+  lignesInterruption: []

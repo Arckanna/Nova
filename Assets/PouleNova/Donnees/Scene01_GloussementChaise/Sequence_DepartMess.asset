@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f411b2b17bbf3b4496865566a748efb9, type: 3}
+  m_Name: Sequence_DepartMess
+  m_EditorClassIdentifier: 
+  identifiant: sequence_depart_mess
+  noteAuteur: "Transition ajout\u00E9e par le jeu. \u00AB Bonne nuit, Nova \u00BB vient du r\u00E9cit (p. 6) ; la chaise fabriqu\u00E9e sur ses heures de repos vient du chapitre II-Bis (p. 9). Le prototype r\u00E9unit les deux soirs en un."
+  lignes:
+  - locuteur: ""
+    texte: "L'ing\u00E9nieur se rel\u00E8ve en s'\u00E9tirant."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Bonne nuit, Nova\u2026 Non, attends. Viens avec moi au mess."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "J'ai fabriqu\u00E9 quelque chose pendant mes heures de repos."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  lignesReprise: []
+  lignesInterruption: []

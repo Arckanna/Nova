@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f411b2b17bbf3b4496865566a748efb9, type: 3}
+  m_Name: Confidence_Pluie
+  m_EditorClassIdentifier: 
+  identifiant: confidence_pluie
+  noteAuteur: "R\u00E9cit, chapitre I, p. 4-5 (\u00AB L'Oreille attentive de la serre \u00BB), condens\u00E9 pour durer environ une minute. Les r\u00E9pliques de l'ing\u00E9nieur sont reprises ou resserr\u00E9es depuis le r\u00E9cit ; les gestes de Nova suivent le r\u00E9cit. Ajouts du jeu : lignes de reprise et d'interruption."
+  lignes:
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Tu sais ce qui me manque le plus ?"
+    reactionNova: 2
+    pointDeReprise: 1
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "La pluie."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "C'est idiot, hein ?"
+    reactionNova: 3
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Le bruit contre les fen\u00EAtres. L'odeur quand elle tombe sur la terre chaude."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Ici, tout est tellement\u2026 silencieux. Et parfois j'ai peur que ce silence finisse par devenir normal."
+    reactionNova: 4
+    pointDeReprise: 0
+    pauseApres: 0.5
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Voil\u00E0. Maintenant je raconte mes \u00E9tats d'\u00E2me \u00E0 une poule."
+    reactionNova: 0
+    pointDeReprise: 1
+    pauseApres: 0.0
+  - locuteur: "Nova"
+    texte: "Cot."
+    reactionNova: 1
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Merci pour ton avis."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Je suis cens\u00E9 \u00EAtre celui qui sait quoi faire. Quand quelque chose tombe en panne, c'est toujours : \u00AB On appelle le chef. \u00BB"
+    reactionNova: 0
+    pointDeReprise: 1
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Mais il y a des jours o\u00F9 je n'en sais rien. Des jours o\u00F9 je suis fatigu\u00E9."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Et je ne peux pas vraiment leur dire."
+    reactionNova: 4
+    pointDeReprise: 0
+    pauseApres: 0.5
+  - locuteur: ""
+    texte: "Nova donne un petit coup de bec sur la fermeture de sa combinaison."
+    reactionNova: 5
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "H\u00E9. D'accord, d'accord. Je sais. Arr\u00EAte de r\u00E9fl\u00E9chir et donne les graines."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Je crois que \u00E7a m'a fait du bien de te le dire. Et toi, au moins, tu ne vas rien r\u00E9p\u00E9ter."
+    reactionNova: 0
+    pointDeReprise: 1
+    pauseApres: 0.0
+  - locuteur: ""
+    texte: "Nova \u00E9met un gloussement tr\u00E8s s\u00E9rieux."
+    reactionNova: 1
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Parfait. Secret professionnel."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  lignesReprise:
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Te revoil\u00E0. Bon\u2026 o\u00F9 j'en \u00E9tais."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  lignesInterruption:
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Tu as raison, va. Ce n'est pas tr\u00E8s passionnant."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0

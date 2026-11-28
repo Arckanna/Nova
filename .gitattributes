@@ -1,0 +1,15 @@
+# Fichiers Unity en texte : fins de ligne normalisées
+*.cs        text diff=csharp
+*.unity     text merge=unityyamlmerge eol=lf
+*.prefab    text merge=unityyamlmerge eol=lf
+*.asset     text merge=unityyamlmerge eol=lf
+*.mat       text merge=unityyamlmerge eol=lf
+*.meta      text eol=lf
+
+# Gros binaires : à passer en Git LFS quand les vrais modèles arriveront
+*.fbx  binary
+*.png  binary
+*.jpg  binary
+*.wav  binary
+*.ogg  binary
+*.psd  binary

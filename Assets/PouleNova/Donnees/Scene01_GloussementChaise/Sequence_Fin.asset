@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f411b2b17bbf3b4496865566a748efb9, type: 3}
+  m_Name: Sequence_Fin
+  m_EditorClassIdentifier: 
+  identifiant: sequence_fin
+  noteAuteur: "Gestes de Nova : p. 9. \u00AB Voil\u00E0. C'est officiel. \u00BB et \u00AB place \u00E0 table \u00BB : p. 8. La paperasse : clin d'\u0153il \u00E0 la derni\u00E8re r\u00E9plique du commandant, p. 9."
+  lignes:
+  - locuteur: ""
+    texte: "Nova lisse ses plumes et se tourne vers la table."
+    reactionNova: 7
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: ""
+    texte: "Elle pousse un petit gloussement d'une autorit\u00E9 tranquille."
+    reactionNova: 1
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Voil\u00E0. C'est officiel."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Tu as gagn\u00E9 ta place \u00E0 table."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  - locuteur: "L'ing\u00E9nieur"
+    texte: "Reste \u00E0 l'annoncer au commandant. Je sens qu'il va adorer la paperasse."
+    reactionNova: 0
+    pointDeReprise: 0
+    pauseApres: 0.0
+  lignesReprise: []
+  lignesInterruption: []
